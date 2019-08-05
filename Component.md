@@ -1,0 +1,137 @@
+_Component_ is a class that allows to implement advanced rendering operations. 
+
+__<a name="type-component">`Component`</a>__: Preact component.
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center">_disable<br>__x</td>
+  <td><em>boolean</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Turns off stateful re-rendering.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">displayName</td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The display name.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>context*</strong></td>
+  <td><em>!Object</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The context.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>props*</strong></td>
+  <td><em>!Object</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The properties.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>state*</strong></td>
+  <td><em>!Object</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The state.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>setState*</strong></td>
+  <td><em>function(!Object, function(): void=): void</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>forceUpdate*</strong></td>
+  <td><em>function(function(): void=): void</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>render*</strong></td>
+  <td><em>function(!Object=, !Object=, !Object=): <a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>componentWillMount*</strong></td>
+  <td><em>function(): void</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>componentDidMount*</strong></td>
+  <td><em>function(): void</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>componentWillUnmount*</strong></td>
+  <td><em>function(): void</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>getChildContext*</strong></td>
+  <td><em>function(): !Object</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>componentWillReceiveProps*</strong></td>
+  <td><em>function(!Object=, !Object=): void</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>shouldComponentUpdate*</strong></td>
+  <td><em>function(!Object=, !Object=, !Object=): boolean</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>componentWillUpdate*</strong></td>
+  <td><em>function(!Object=, !Object=, !Object=): void</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>componentDidUpdate*</strong></td>
+  <td><em>function(!Object=, !Object=, !Object=): void</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td></td>
+ </tr>
+</table>
