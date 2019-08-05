@@ -12,8 +12,8 @@ import { h, createElement,
 <a name="table-of-contents"></a>
 
 - [On This Page](#on-this-page)
-- [`h(nodeName: string|!Function, attributes=: Object, ...args: !(VNode|Array<!VNode>)): !preact.VNode`](#hnodename-stringfunctionattributes-objectargs-vnodearrayvnode-preactvnode)
-- [`cloneElement(vnode: !VNode, props=: Object, ...args: !(VNode|Array<!VNode>)): !preact.VNode`](#cloneelementvnode-vnodeprops-objectargs-vnodearrayvnode-preactvnode)
+- [`h(nodeName: string|!Function, attributes=: Object, ...args: !(VNode|Array<!VNode>)): !VNode`](#hnodename-stringfunctionattributes-objectargs-vnodearrayvnode-vnode)
+- [`cloneElement(vnode: !VNode, props=: Object, ...args: !(VNode|Array<!VNode>)): !VNode`](#cloneelementvnode-vnodeprops-objectargs-vnodearrayvnode-vnode)
 - [`createRef(): !Object`](#createref-object)
 - [`render(vnode: !VNode, parent: Element, merge=: Element): void`](#rendervnode-vnodeparent-elementmerge-element-void)
 - [`rerender(): void`](#rerender-void)
@@ -22,7 +22,7 @@ import { h, createElement,
   [[/.documentary/section-breaks/0.svg]]
 </a></p>
 
-## `h(`<br/>&nbsp;&nbsp;`nodeName: string|!Function,`<br/>&nbsp;&nbsp;`attributes=: Object,`<br/>&nbsp;&nbsp;`...args: !(VNode|Array<!VNode>),`<br/>`): !preact.VNode`
+## `h(`<br/>&nbsp;&nbsp;`nodeName: string|!Function,`<br/>&nbsp;&nbsp;`attributes=: Object,`<br/>&nbsp;&nbsp;`...args: !(VNode|Array<!VNode>),`<br/>`): !VNode`
 The pragma (rendering) function.
 
  - <kbd><strong>nodeName*</strong></kbd> <em>string|!Function</em> : An element name. Ex: `div`, `a`, `span`, etc.
@@ -35,7 +35,7 @@ Alias: `createElement`.
   [[/.documentary/section-breaks/1.svg]]
 </a></p>
 
-## `cloneElement(`<br/>&nbsp;&nbsp;`vnode: !VNode,`<br/>&nbsp;&nbsp;`props=: Object,`<br/>&nbsp;&nbsp;`...args: !(VNode|Array<!VNode>),`<br/>`): !preact.VNode`
+## `cloneElement(`<br/>&nbsp;&nbsp;`vnode: !VNode,`<br/>&nbsp;&nbsp;`props=: Object,`<br/>&nbsp;&nbsp;`...args: !(VNode|Array<!VNode>),`<br/>`): !VNode`
 Clones the given VNode, optionally adding attributes/props and replacing its children.
 
  - <kbd><strong>vnode*</strong></kbd> <em>!VNode</em> : The virtual DOM element to clone.
