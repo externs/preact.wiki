@@ -25,7 +25,7 @@ The pragma (rendering) function.
 
  - <kbd><strong>nodeName*</strong></kbd> <em>string|!Function</em> : An element name. Ex: `div`, `a`, `span`, etc.
  - <kbd>**attributes**</kbd> <em>Object</em> (optional): Any attributes/props to set on the created element.
- - <kbd><strong>...args*</strong></kbd> <em>!(preact.VNode|Array<!preact.VNode>)</em> : Additional arguments are taken to be children to append. Can be infinitely nested Arrays.
+ - <kbd>**...args**</kbd> <em>!(preact.VNode|Array<!preact.VNode>)</em> (optional): Additional arguments are taken to be children to append. Can be infinitely nested Arrays.
 
 
 ## `createElement(`<br/>&nbsp;&nbsp;`nodeName: string|!Function,`<br/>&nbsp;&nbsp;`attributes=: Object,`<br/>&nbsp;&nbsp;`...args: !(preact.VNode|Array<!preact.VNode>),`<br/>`): !preact.VNode`
@@ -33,7 +33,7 @@ The pragma (rendering) function. Alias of `h`.
 
  - <kbd><strong>nodeName*</strong></kbd> <em>string|!Function</em> : An element name. Ex: `div`, `a`, `span`, etc.
  - <kbd>**attributes**</kbd> <em>Object</em> (optional): Any attributes/props to set on the created element.
- - <kbd><strong>...args*</strong></kbd> <em>!(preact.VNode|Array<!preact.VNode>)</em> : Additional arguments are taken to be children to append. Can be infinitely nested Arrays.
+ - <kbd>**...args**</kbd> <em>!(preact.VNode|Array<!preact.VNode>)</em> (optional): Additional arguments are taken to be children to append. Can be infinitely nested Arrays.
 
 
 ## `cloneElement(`<br/>&nbsp;&nbsp;`vnode: !preact.VNode,`<br/>&nbsp;&nbsp;`props=: Object,`<br/>&nbsp;&nbsp;`...args: !(preact.VNode|Array<!preact.VNode>),`<br/>`): !preact.VNode`
@@ -41,7 +41,7 @@ Clones the given VNode, optionally adding attributes/props and replacing its chi
 
  - <kbd><strong>vnode*</strong></kbd> <em>!preact.VNode</em> : The virtual DOM element to clone.
  - <kbd>**props**</kbd> <em>Object</em> (optional): Attributes/props to add when cloning.
- - <kbd><strong>...args*</strong></kbd> <em>!(preact.VNode|Array<!preact.VNode>)</em> : Any additional arguments will be used as replacement children.
+ - <kbd>**...args**</kbd> <em>!(preact.VNode|Array<!preact.VNode>)</em> (optional): Any additional arguments will be used as replacement children.
 
 
 ## `createRef(): !Object`
