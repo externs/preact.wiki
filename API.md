@@ -12,10 +12,10 @@ import { h, createElement,
 <a name="table-of-contents"></a>
 
 - [On This Page](#on-this-page)
-- [`h(nodeName: string|!Function, attributes=: Object, ...args: !(VNode|Array<!VNode>)): !VNode`](#hnodename-stringfunctionattributes-objectargs-vnodearrayvnode-vnode)
-- [`cloneElement(vnode: !VNode, props=: Object, ...args: !(VNode|Array<!VNode>)): !VNode`](#cloneelementvnode-vnodeprops-objectargs-vnodearrayvnode-vnode)
+- [`h(nodeName, attributes=, ...args): !VNode`](#hnodename-stringfunctionattributes-objectargs-vnodearrayvnode-vnode)
+- [`cloneElement(vnode, props=, ...args): !VNode`](#cloneelementvnode-vnodeprops-objectargs-vnodearrayvnode-vnode)
 - [`createRef(): !Object`](#createref-object)
-- [`render(vnode: !VNode, parent: Element, merge=: Element): void`](#rendervnode-vnodeparent-elementmerge-element-void)
+- [`render(vnode, parent, merge=): void`](#rendervnode-vnodeparent-elementmerge-element-void)
 - [`rerender(): void`](#rerender-void)
 
 <p align="center"><a href="#table-of-contents">
