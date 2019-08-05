@@ -29,7 +29,7 @@ console.log(f, 'Prototype:', f.nodeName.prototype)
 // - string component
 console.log(<string-element prop="test" />)
 ```
-```
+```js
 VNode {
   nodeName: [Function: ComponentConstructor],
   children: [],
