@@ -88,7 +88,7 @@ __<a name="type-vnode">`VNode`</a>__: Virtual DOM Node.
 </table>
 
 
-`function(new: Component)` __<a name="type-componentconstructor">`ComponentConstructor`</a> extends `{ defaultProps: !Object, getDerivedStateFromProps: (props: !Object, state: !Object) => !Object }`__: A component that extends preact.Component to set default properties. https://git.io/fjHoZ
+<code>function(new: <a href="Component#type-component" title="Preact component.">Component</a>)</code> __<a name="type-componentconstructor">`ComponentConstructor`</a> extends `{ defaultProps: !Object, getDerivedStateFromProps: (props: !Object, state: !Object) => !Object }`__: A component that extends preact.Component to set default properties. https://git.io/fjHoZ
 <table>
  <thead><tr>
   <th>Name</th>

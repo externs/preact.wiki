@@ -40,7 +40,7 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">afterMount</td>
-  <td><em>function(!Component): void</em></td>
+  <td><em>function(<a href="Component#type-component" title="Preact component.">!Component</a>): void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -48,7 +48,7 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">afterUpdate</td>
-  <td><em>function(!Component): void</em></td>
+  <td><em>function(<a href="Component#type-component" title="Preact component.">!Component</a>): void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -56,7 +56,7 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">beforeUnmount</td>
-  <td><em>function(!Component): void</em></td>
+  <td><em>function(<a href="Component#type-component" title="Preact component.">!Component</a>): void</em></td>
  </tr>
  <tr></tr>
  <tr>
