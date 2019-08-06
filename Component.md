@@ -15,7 +15,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
   <td>Turns off stateful re-rendering.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">defaultProps</td>
+  <td rowSpan="3" align="center"><kbd>static</kbd> defaultProps</td>
   <td><em>!Object</em></td>
  </tr>
  <tr></tr>
@@ -47,7 +47,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
   <td>The state.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">getDerivedStateFromProps</td>
+  <td rowSpan="3" align="center"><kbd>static</kbd> getDerivedStateFromProps</td>
   <td><em>(props: !Object, state: !Object) => Object</em></td>
  </tr>
  <tr></tr>
