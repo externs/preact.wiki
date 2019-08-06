@@ -7,12 +7,12 @@ __<a name="type-component">`Component`</a>__: Preact component.
   <th>Type &amp; Description</th>
  </tr></thead>
  <tr>
-  <td rowSpan="3" align="center">_disable<br>__x</td>
-  <td><em>boolean</em></td>
+  <td rowSpan="3" align="center"><kbd>static</kbd> getDerivedStateFromProps</td>
+  <td><em>(props: !Object, state: !Object) => Object</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>Turns off stateful re-rendering.</td>
+  <td>The function to compute the state from properties.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><kbd>static</kbd> defaultProps</td>
@@ -23,12 +23,12 @@ __<a name="type-component">`Component`</a>__: Preact component.
   <td>Properties that will be assigned upon construction of the component.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>context*</strong></td>
-  <td><em>!Object</em></td>
+  <td rowSpan="3" align="center"><strong>render*</strong></td>
+  <td><em>(props?: !Object, state?: !Object, context?: !Object) => <a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a></em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The context.</td>
+  <td></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>props*</strong></td>
@@ -47,12 +47,12 @@ __<a name="type-component">`Component`</a>__: Preact component.
   <td>The state.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><kbd>static</kbd> getDerivedStateFromProps</td>
-  <td><em>(props: !Object, state: !Object) => Object</em></td>
+  <td rowSpan="3" align="center">_disable<br>__x</td>
+  <td><em>boolean</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The function to compute the state from properties.</td>
+  <td>Turns off stateful re-rendering.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>setState*</strong></td>
@@ -71,12 +71,12 @@ __<a name="type-component">`Component`</a>__: Preact component.
   <td></td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>render*</strong></td>
-  <td><em>(props?: !Object, state?: !Object, context?: !Object) => <a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a></em></td>
+  <td rowSpan="3" align="center"><strong>context*</strong></td>
+  <td><em>!Object</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>The context.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentWillMount*</strong></td>
