@@ -55,7 +55,7 @@ __<a name="type-vnode">`VNode`</a>__: Virtual DOM Node.
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center"><strong>nodeName*</strong></td>
-  <td><em>(string | function(new: <a href="Component#type-component" title="Preact component.">Component</a>) | Function)</em></td>
+  <td><em>(string | function(new: <a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">Component</a>) | Function)</em></td>
  </tr>
  <tr></tr>
  <tr>

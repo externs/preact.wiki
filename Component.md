@@ -1,6 +1,6 @@
 _Component_ is a class that allows to implement advanced rendering operations, such as lifecycle methods.
 
-__<a name="type-component">`Component`</a>__: Preact component.
+__<a name="type-component">`Component`</a>__: A base class that is usually subclassed to create stateful _Preact_ components.
 <table>
  <thead><tr>
   <th>Name</th>
@@ -76,7 +76,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>The <code>render()</code> function is required for all components. It can inspect the props and state of the component, and should return a <em>Preact</em> element or <code>null</code>.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentWillMount*</strong></td>
