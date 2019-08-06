@@ -16,7 +16,7 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">debounceRendering</td>
-  <td><em>function(function(): void): void</em></td>
+  <td><em>(callback: function(): void) => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -24,7 +24,7 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">vnode</td>
-  <td><em>function(<a href="VNode#type-vnode" title="Virtual DOM Node.">!VNode</a>): void</em></td>
+  <td><em>(vnode: <a href="VNode#type-vnode" title="Virtual DOM Node.">!VNode</a>) => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -32,7 +32,7 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">event</td>
-  <td><em>function(!Event): !Event</em></td>
+  <td><em>(event: !Event) => Event</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -40,7 +40,7 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">afterMount</td>
-  <td><em>function(<a href="Component#type-component" title="Preact component.">!Component</a>): void</em></td>
+  <td><em>(component: <a href="Component#type-component" title="Preact component.">!Component</a>) => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -48,7 +48,7 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">afterUpdate</td>
-  <td><em>function(<a href="Component#type-component" title="Preact component.">!Component</a>): void</em></td>
+  <td><em>(component: <a href="Component#type-component" title="Preact component.">!Component</a>) => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -56,7 +56,7 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">beforeUnmount</td>
-  <td><em>function(<a href="Component#type-component" title="Preact component.">!Component</a>): void</em></td>
+  <td><em>(component: <a href="Component#type-component" title="Preact component.">!Component</a>) => void</em></td>
  </tr>
  <tr></tr>
  <tr>

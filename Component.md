@@ -48,7 +48,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center">getDerivedStateFromProps</td>
-  <td><em>function(!Object, !Object): !Object</em></td>
+  <td><em>(props: !Object, state: !Object) => Object</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -56,7 +56,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>setState*</strong></td>
-  <td><em>function(!Object, function(): void=): void</em></td>
+  <td><em>(state: !Object, callback?: function(): void) => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -64,7 +64,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>forceUpdate*</strong></td>
-  <td><em>function(function(): void=): void</em></td>
+  <td><em>(callback?: function(): void) => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -72,7 +72,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>render*</strong></td>
-  <td><em>function(!Object=, !Object=, !Object=): <a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a></em></td>
+  <td><em>(props?: !Object, state?: !Object, context?: !Object) => <a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a></em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -80,7 +80,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentWillMount*</strong></td>
-  <td><em>function(): void</em></td>
+  <td><em>() => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -88,7 +88,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentDidMount*</strong></td>
-  <td><em>function(): void</em></td>
+  <td><em>() => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -96,7 +96,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentWillUnmount*</strong></td>
-  <td><em>function(): void</em></td>
+  <td><em>() => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -104,7 +104,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>getChildContext*</strong></td>
-  <td><em>function(): !Object</em></td>
+  <td><em>() => Object</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -112,7 +112,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentWillReceiveProps*</strong></td>
-  <td><em>function(!Object=, !Object=): void</em></td>
+  <td><em>(nextProps?: !Object, nextContext?: !Object) => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -120,7 +120,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>shouldComponentUpdate*</strong></td>
-  <td><em>function(!Object=, !Object=, !Object=): boolean</em></td>
+  <td><em>(nextProps?: !Object, nextState?: !Object, nextContext?: !Object) => boolean</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -128,7 +128,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentWillUpdate*</strong></td>
-  <td><em>function(!Object=, !Object=, !Object=): void</em></td>
+  <td><em>(nextProps?: !Object, nextState?: !Object, nextContext?: !Object) => void</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -136,7 +136,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentDidUpdate*</strong></td>
-  <td><em>function(!Object=, !Object=, !Object=): void</em></td>
+  <td><em>(prevProps?: !Object, prevState?: !Object, prevContext?: !Object) => void</em></td>
  </tr>
  <tr></tr>
  <tr>
