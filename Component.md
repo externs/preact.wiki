@@ -15,12 +15,12 @@ __<a name="type-component">`Component`</a>__: Preact component.
   <td>Turns off stateful re-rendering.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">displayName</td>
-  <td><em>string</em></td>
+  <td rowSpan="3" align="center">defaultProps</td>
+  <td><em>!Object</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The display name.</td>
+  <td>Properties that will be assigned upon construction of the component.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>context*</strong></td>
@@ -45,6 +45,14 @@ __<a name="type-component">`Component`</a>__: Preact component.
  <tr></tr>
  <tr>
   <td>The state.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">getDerivedStateFromProps</td>
+  <td><em>function(!Object, !Object): !Object</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The function to compute the state from properties.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>setState*</strong></td>

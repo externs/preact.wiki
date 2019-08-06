@@ -55,7 +55,7 @@ __<a name="type-vnode">`VNode`</a>__: Virtual DOM Node.
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center"><strong>nodeName*</strong></td>
-  <td><em>(string | <a href="#type-componentconstructor" title="A component that extends preact.Component to set default properties. https://git.io/fjHoZ">ComponentConstructor</a> | Function)</em></td>
+  <td><em>(string | function(new: <a href="Component#type-component" title="Preact component.">Component</a>) | Function)</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -63,11 +63,11 @@ __<a name="type-vnode">`VNode`</a>__: Virtual DOM Node.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>children*</strong></td>
-  <td><em>!Array&lt;(<a href="#type-vnode" title="Virtual DOM Node.">!VNode</a> | string)&gt;</em></td>
+  <td><em>!Array&lt;(<a href="#type-vnode" title="Virtual DOM Node.">VNode</a> | string | boolean | number | undefined)&gt;</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The children of node.</td>
+  <td>The children of node. Can be scalar values (string, number, boolean, null, undefined, etc), more Virtual DOM elements, or infinitely nested arrays of the above.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">key</td>
@@ -84,22 +84,5 @@ __<a name="type-vnode">`VNode`</a>__: Virtual DOM Node.
  <tr></tr>
  <tr>
   <td>The properties of this VNode.</td>
- </tr>
-</table>
-
-
-<code>function(new: <a href="Component#type-component" title="Preact component.">Component</a>)</code> __<a name="type-componentconstructor">`ComponentConstructor`</a> extends `{ defaultProps: !Object, getDerivedStateFromProps: (props: !Object, state: !Object) => !Object }`__: A component that extends preact.Component to set default properties. https://git.io/fjHoZ
-<table>
- <thead><tr>
-  <th>Name</th>
-  <th>Type &amp; Description</th>
- </tr></thead>
- <tr>
-  <td rowSpan="3" align="center"><strong>defaultProps*</strong></td>
-  <td><em>*</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>props</td>
  </tr>
 </table>
