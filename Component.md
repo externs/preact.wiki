@@ -1,4 +1,4 @@
-_Component_ is a class that allows to implement advanced rendering operations. 
+_Component_ is a class that allows to implement advanced rendering operations, such as lifecycle methods.
 
 __<a name="type-component">`Component`</a>__: Preact component.
 <table>
@@ -84,7 +84,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>Called before the component gets mounted to the DOM.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentDidMount*</strong></td>
@@ -92,7 +92,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>Called after the component gets mounted to the DOM.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentWillUnmount*</strong></td>
@@ -100,7 +100,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>Called prior to removal from the DOM.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>getChildContext*</strong></td>
@@ -116,7 +116,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>Called before new props get accepted.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>shouldComponentUpdate*</strong></td>
@@ -124,7 +124,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>Called before <code>render()</code>. Should return <code>false</code> to skip render.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentWillUpdate*</strong></td>
@@ -132,7 +132,7 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>Called before <code>render()</code>.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>componentDidUpdate*</strong></td>
@@ -140,6 +140,6 @@ __<a name="type-component">`Component`</a>__: Preact component.
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>Called after <code>render()</code>.</td>
  </tr>
 </table>
