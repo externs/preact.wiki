@@ -2,6 +2,8 @@
   [[/.documentary/section-breaks/-1.svg]]
 </a></p>
 
+Most of documentation comes from _Preact_ authors, for example https://preactjs.com/guide/api-reference.
+
 https://compiler.page
 
 <table>
