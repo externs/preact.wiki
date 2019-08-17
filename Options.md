@@ -16,50 +16,62 @@ __<a name="type-options">`options`</a>__: Options for Preact.
  </tr>
  <tr>
   <td rowSpan="3" align="center">debounceRendering</td>
-  <td><em>(callback: function(): void) => void</em></td>
+  <td><em>(callback: function(): void) => ?</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>
+   <kbd><strong>callback*</strong></kbd> <em><code>function(): void</code></em>: The callback.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">vnode</td>
-  <td><em>(vnode: <a href="VNode#type-vnode" title="Virtual DOM Node.">!VNode</a>) => void</em></td>
+  <td><em>(vnode: <a href="VNode#type-vnode" title="Virtual DOM Node.">!VNode</a>) => ?</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>
+   <kbd><strong>vnode*</strong></kbd> <em><code><a href="VNode#type-vnode" title="Virtual DOM Node.">!VNode</a></code></em>: The VNode.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">event</td>
-  <td><em>(event: !Event) => Event</em></td>
+  <td><em>(event: !Event) => !Event</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>
+   <kbd><strong>event*</strong></kbd> <em><code>!Event</code></em>: The event.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">afterMount</td>
-  <td><em>(component: <a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">!Component</a>) => void</em></td>
+  <td><em>(component: <a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">!Component</a>) => ?</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>
+   <kbd><strong>component*</strong></kbd> <em><code><a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">!Component</a></code></em>: The component.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">afterUpdate</td>
-  <td><em>(component: <a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">!Component</a>) => void</em></td>
+  <td><em>(component: <a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">!Component</a>) => ?</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>
+   <kbd><strong>component*</strong></kbd> <em><code><a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">!Component</a></code></em>: The component.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">beforeUnmount</td>
-  <td><em>(component: <a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">!Component</a>) => void</em></td>
+  <td><em>(component: <a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">!Component</a>) => ?</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td></td>
+  <td>
+   <kbd><strong>component*</strong></kbd> <em><code><a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">!Component</a></code></em>: The component.
+  </td>
  </tr>
 </table>

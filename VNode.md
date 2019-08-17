@@ -54,35 +54,43 @@ __<a name="type-vnode">`VNode`</a>__: Virtual DOM Node.
   <th>Type &amp; Description</th>
  </tr></thead>
  <tr>
-  <td rowSpan="3" align="center"><strong>nodeName*</strong></td>
+  <td rowSpan="3" align="center"><ins>nodeName</ins></td>
   <td><em>(string | function(new: <a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">Component</a>) | Function)</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The string of the DOM node to create or Component constructor to render.</td>
+  <td>
+   The string of the DOM node to create or Component constructor to render.
+  </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>children*</strong></td>
+  <td rowSpan="3" align="center"><ins>children</ins></td>
   <td><em>!Array&lt;(<a href="#type-vnode" title="Virtual DOM Node.">VNode</a> | string | boolean | number | undefined)&gt;</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The children of node. Can be scalar values (string, number, boolean, null, undefined, etc), more Virtual DOM elements, or infinitely nested arrays of the above.</td>
+  <td>
+   The children of node. Can be scalar values (string, number, boolean, null, undefined, etc), more Virtual DOM elements, or infinitely nested arrays of the above.
+  </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">key</td>
+  <td rowSpan="3" align="center"><ins>key</ins></td>
   <td><em>(string | number)</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The key used to identify this VNode in a list.</td>
+  <td>
+   The key used to identify this VNode in a list.
+  </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>attributes*</strong></td>
+  <td rowSpan="3" align="center"><ins>attributes</ins></td>
   <td><em>Object</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The properties of this VNode.</td>
+  <td>
+   The properties of this VNode.
+  </td>
  </tr>
 </table>
