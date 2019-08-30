@@ -34,7 +34,7 @@ __<a name="type-preactprops">`PreactProps`</a> extends `Object`__
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center"><ins>dangerouslySetInnerHTML</ins></td>
-  <td><em>{ _\_html: * }</em></td>
+  <td><em>{ __html: * }</em></td>
  </tr>
  <tr></tr>
  <tr>
