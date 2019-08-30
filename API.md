@@ -13,8 +13,9 @@ import { h, createElement,
 
 - [On This Page](#on-this-page)
   * [`PreactProps`](#type-preactprops)
-- [`h(nodeName, attributes=, ...args): !VNode`](#hnodename-stringfunctionattributes-preactpropsargs-vnodearrayvnodestringbooleannumberundefinedstringbooleannumberundefined-vnode)
-- [`cloneElement(vnode, props=, ...args): !VNode`](#cloneelementvnode-vnodeprops-preactpropsargs-vnodearrayvnodestringbooleannumberundefinedstringbooleannumberundefined-vnode)
+  * [`AcceptedChild`](#type-acceptedchild)
+- [`h(nodeName, attributes=, ...args): !VNode`](#hnodename-stringfunctionattributes-preactpropsargs-acceptedchildarrayacceptedchild-vnode)
+- [`cloneElement(vnode, props=, ...args): !VNode`](#cloneelementvnode-vnodeprops-preactpropsargs-acceptedchildarrayacceptedchild-vnode)
 - [`createRef(): !Object`](#createref-object)
 - [`render(vnode, parent, merge=): void`](#rendervnode-vnodeparent-elementmerge-element-void)
 - [`rerender(): void`](#rerender-void)
@@ -33,7 +34,7 @@ __<a name="type-preactprops">`PreactProps`</a> extends `Object`__
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center"><ins>dangerouslySetInnerHTML</ins></td>
-  <td><em>{ __html: * }</em></td>
+  <td><em>{ _\_html: * }</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -57,35 +58,43 @@ __<a name="type-preactprops">`PreactProps`</a> extends `Object`__
   [[/.documentary/section-breaks/1.svg]]
 </a></p>
 
-## <code><ins>h</ins>(</code><sub><br/>&nbsp;&nbsp;`nodeName: string|!Function,`<br/>&nbsp;&nbsp;`attributes=: PreactProps,`<br/>&nbsp;&nbsp;`...args: VNode|Array<VNode|string|boolean|number|undefined>|string|boolean|number|undefined,`<br/></sub><code>): <i>!VNode</i></code>
-The pragma (rendering) function.
+Accepted children are _VNode_s and primitives, and arrays of them.
 
- - <kbd><strong>nodeName*</strong></kbd> <em><code>(string \| !Function)</code></em>: An element name. Ex: `div`, `a`, `span`, etc.
- - <kbd>attributes</kbd> <em><code>[PreactProps](#type-preactprops)</code></em> (optional): Any attributes/props to set on the created element.
- - <kbd>...args</kbd> <em><code>(<a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a> \| Array&lt;(<a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a> \| string \| boolean \| number \| undefined)&gt; \| string \| boolean \| number \| undefined)</code></em> (optional): Additional arguments are taken to be children to append. Can be infinitely nested Arrays.
-
-Alias: `createElement`.
+<code>(<a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a> \| string \| boolean \| number \| undefined)</code> __<a name="type-acceptedchild">`AcceptedChild`</a>__: A child node that can be passed to some methods.
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/2.svg]]
 </a></p>
 
-## <code><ins>cloneElement</ins>(</code><sub><br/>&nbsp;&nbsp;`vnode: !VNode,`<br/>&nbsp;&nbsp;`props=: PreactProps,`<br/>&nbsp;&nbsp;`...args: VNode|Array<VNode|string|boolean|number|undefined>|string|boolean|number|undefined,`<br/></sub><code>): <i>!VNode</i></code>
+## <code><ins>h</ins>(</code><sub><br/>&nbsp;&nbsp;`nodeName: string|!Function,`<br/>&nbsp;&nbsp;`attributes=: PreactProps,`<br/>&nbsp;&nbsp;`...args: AcceptedChild|Array<AcceptedChild>,`<br/></sub><code>): <i>!VNode</i></code>
+The pragma (rendering) function.
+
+ - <kbd><strong>nodeName*</strong></kbd> <em><code>(string \| !Function)</code></em>: An element name. Ex: `div`, `a`, `span`, etc.
+ - <kbd>attributes</kbd> <em><code>[PreactProps](#type-preactprops)</code></em> (optional): Any attributes/props to set on the created element.
+ - <kbd>...args</kbd> <em><code>(<a href="#type-acceptedchild" title="A child node that can be passed to some methods.">AcceptedChild</a> \| Array&lt;<a href="#type-acceptedchild" title="A child node that can be passed to some methods.">AcceptedChild</a>&gt;)</code></em> (optional): Additional arguments are taken to be children to append. Can be infinitely nested Arrays.
+
+Alias: `createElement`.
+
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/3.svg]]
+</a></p>
+
+## <code><ins>cloneElement</ins>(</code><sub><br/>&nbsp;&nbsp;`vnode: !VNode,`<br/>&nbsp;&nbsp;`props=: PreactProps,`<br/>&nbsp;&nbsp;`...args: AcceptedChild|Array<AcceptedChild>,`<br/></sub><code>): <i>!VNode</i></code>
 Clones the given VNode, optionally adding attributes/props and replacing its children.
 
  - <kbd><strong>vnode*</strong></kbd> <em><code><a href="VNode#type-vnode" title="Virtual DOM Node.">!VNode</a></code></em>: The virtual DOM element to clone.
  - <kbd>props</kbd> <em><code>[PreactProps](#type-preactprops)</code></em> (optional): Attributes/props to add when cloning.
- - <kbd>...args</kbd> <em><code>(<a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a> \| Array&lt;(<a href="VNode#type-vnode" title="Virtual DOM Node.">VNode</a> \| string \| boolean \| number \| undefined)&gt; \| string \| boolean \| number \| undefined)</code></em> (optional): Any additional arguments will be used as replacement children.
+ - <kbd>...args</kbd> <em><code>(<a href="#type-acceptedchild" title="A child node that can be passed to some methods.">AcceptedChild</a> \| Array&lt;<a href="#type-acceptedchild" title="A child node that can be passed to some methods.">AcceptedChild</a>&gt;)</code></em> (optional): Any additional arguments will be used as replacement children.
 
 <p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/3.svg]]
+  [[/.documentary/section-breaks/4.svg]]
 </a></p>
 
 ## <code><ins>createRef</ins>(): <i>!Object</i></code>
 Just returns an object...?
 
 <p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/4.svg]]
+  [[/.documentary/section-breaks/5.svg]]
 </a></p>
 
 ## <code><ins>render</ins>(</code><sub><br/>&nbsp;&nbsp;`vnode: !VNode,`<br/>&nbsp;&nbsp;`parent: Element,`<br/>&nbsp;&nbsp;`merge=: Element,`<br/></sub><code>): <i>void</i></code>
@@ -96,7 +105,7 @@ Render JSX into a `parent` Element.
  - <kbd>merge</kbd> <em>`Element`</em> (optional): Attempt to re-use an existing DOM tree rooted at `merge`.
 
 <p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/5.svg]]
+  [[/.documentary/section-breaks/6.svg]]
 </a></p>
 
 ## <code><ins>rerender</ins>(): <i>void</i></code>
