@@ -34,17 +34,20 @@ VNode {
   nodeName: [Function: ComponentConstructor],
   children: [],
   attributes: { otherField: 'test' },
-  key: undefined } 'Prototype:' ComponentConstructor {}
+  key: undefined
+} Prototype: ComponentConstructor {}
 VNode {
   nodeName: [Function: FunctionalComponent],
   children: [],
   attributes: { prop: 'test' },
-  key: undefined } 'Prototype:' undefined
+  key: undefined
+} Prototype: undefined
 VNode {
   nodeName: 'string-element',
   children: [],
   attributes: { prop: 'test' },
-  key: undefined }
+  key: undefined
+}
 ```
 
 __<a name="type-vnode">`VNode`</a>__: Virtual DOM Node.
@@ -53,6 +56,16 @@ __<a name="type-vnode">`VNode`</a>__: Virtual DOM Node.
   <th>Name</th>
   <th>Type &amp; Description</th>
  </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><ins>constructor</ins></td>
+  <td><em>new () => <a href="#type-vnode" title="Virtual DOM Node.">VNode</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   Constructor method.
+  </td>
+ </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>nodeName</ins></td>
   <td><em>(string | function(new: <a href="Component#type-component" title="A base class that is usually subclassed to create stateful _Preact_ components.">Component</a>) | Function)</em></td>

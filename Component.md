@@ -41,7 +41,7 @@ __<a name="type-component">`Component`</a>__: A base class that is usually subcl
   </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><ins>_disable</ins><br><ins>__x</ins></td>
+  <td rowSpan="3" align="center"><ins>_disable</ins><br><ins>__x</ins><sup><em>alias</em></sup></td>
   <td><em>boolean</em></td>
  </tr>
  <tr></tr>

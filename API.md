@@ -26,14 +26,14 @@ import { h, createElement,
 
 There are special properties that can be passed to the Preact component. They are defined in the _PreactProps_ type to prevent renaming by the compiler, but this type extends _Object_.
 
-__<a name="type-preactprops">`PreactProps`</a> extends `Object`__
+__<a name="type-preactprops">`PreactProps`</a>__
 <table>
  <thead><tr>
   <th>Name</th>
   <th>Type &amp; Description</th>
  </tr></thead>
  <tr>
-  <td rowSpan="3" align="center"><ins>dangerouslySetInnerHTML</ins></td>
+  <td rowSpan="3" align="center">dangerouslySetInnerHTML</td>
   <td><em>{ __html: * }</em></td>
  </tr>
  <tr></tr>
@@ -43,7 +43,7 @@ __<a name="type-preactprops">`PreactProps`</a> extends `Object`__
   </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><ins>ref</ins></td>
+  <td rowSpan="3" align="center">ref</td>
   <td><em>function(?)</em></td>
  </tr>
  <tr></tr>
